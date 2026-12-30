@@ -8,3 +8,5 @@ __pycache__/
 finish_setup.sh
 Claude outputs/
 Day 20/demo_shop/
+publish_repos.sh
+repos.tsv

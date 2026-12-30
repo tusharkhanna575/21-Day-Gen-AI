@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+pillow
+torch
+open_clip_torch
+notebook
