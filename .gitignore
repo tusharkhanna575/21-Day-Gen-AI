@@ -1,0 +1,10 @@
+.DS_Store
+kaggle.json
+.env
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+*.duckdb
+finish_setup.sh
+Claude outputs/
+Day 20/demo_shop/
